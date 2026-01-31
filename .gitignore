@@ -1,0 +1,32 @@
+# Environment
+.env
+.env.*
+
+# Temp/intermediate files
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# OAuth tokens (keep credentials templates, exclude actual tokens)
+config/token*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
